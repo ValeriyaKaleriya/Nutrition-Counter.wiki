@@ -1,0 +1,1 @@
+A build management system is [Maven](https://github.com/ValeriyaKaleriya/Nutrition-Counter/blob/master/pom.xml)
