@@ -1,6 +1,6 @@
-**Nutrition-Counter**
+## Nutrition-Counter
 
-### The Nutrition-Counter not only shows the calories of the ingredients but also combines them (for example, as in a smoothie) and counts the calories in the recipe. In addition, it works as a macronutrient calculator (shows the number of carbohydrates, proteins, and fats). 
+**The Nutrition-Counter not only shows the calories of the ingredients but also combines them (for example, as in a smoothie) and counts the calories in the recipe. In addition, it works as a macronutrient calculator (shows the number of carbohydrates, proteins, and fats). **
 
 ![](https://user-images.githubusercontent.com/34042727/52555694-b7289c80-2dea-11e9-9e1d-6ea4b2028c48.png)
 
