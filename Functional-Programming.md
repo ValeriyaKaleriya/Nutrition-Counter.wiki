@@ -5,7 +5,7 @@ The final properties were used in all models in the system. Even when we want to
 
 ### (Mostly) side effect free functions
 
-All functions are side effect free:[Example](https://github.com/ValeriyaKaleriya/Nutrition-Counter/blob/master/src/main/java/edu/beuth/nutrition/services/CalculatorService.java)
+All functions are side effect free: [Example](https://github.com/ValeriyaKaleriya/Nutrition-Counter/blob/master/src/main/java/edu/beuth/nutrition/services/CalculatorService.java)
 
 
 ### The use of higher order functions
