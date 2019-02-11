@@ -1,0 +1,2 @@
+The results can be seen in the [Sonarqube](https://sonarcloud.io/dashboard?id=valeriyakaleriya-github)
+![](https://user-images.githubusercontent.com/34042727/52557345-6a939000-2def-11e9-9364-ff7b95082294.png)
